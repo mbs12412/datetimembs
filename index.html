@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date & Time Button</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #output {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Show Today's Date & Time</h1>
+    <button onclick="showDateTime()">Click Me</button>
+
+    <div id="output"></div>
+
+    <script>
+        function showDateTime() {
+            const now = new Date();
+            document.getElementById("output").textContent = now.toString();
+        }
+    </script>
+
+</body>
+</html>
